@@ -1,0 +1,12 @@
+[project]
+name = "shipment-email-cutover"
+version = "0.1.0"
+description = "Typed shipment event tracking with email open and bounce observations"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.0,<3.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

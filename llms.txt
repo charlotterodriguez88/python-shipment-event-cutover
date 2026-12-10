@@ -1,0 +1,19 @@
+# python-shipment-event-cutover
+
+> Typed Python shipment event tracking with email delivery observations and a vendor cutover path.
+
+## What this repository proves
+
+User outcome: A compact shipment workflow that keeps carrier exceptions and email observations distinct during a sender migration.
+Use case: logistics-email-tracking
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiEmailClient`
+
+Infrai capabilities used: email.send, email.get, email.event.list
+Runnable entry points: see README.md
+Verification sources: `tests/test_shipment_tracking.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
